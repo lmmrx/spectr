@@ -1,0 +1,23 @@
+# Optional. Linux host recommended.
+#
+# network_mode: host lets Nmap reach the hotel LAN the host is attached to. SPECTR
+# still binds to 127.0.0.1, so the UI is only reachable from the host itself
+# (http://127.0.0.1:8765). Do not publish ports or change SPECTR_HOST.
+services:
+  spectr:
+    build: .
+    image: spectr:local
+    network_mode: host
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    cap_add: [NET_RAW, NET_ADMIN]   # used only by the nmap binary (file capabilities)
+    environment:
+      SPECTR_HOST: 127.0.0.1
+    volumes:
+      - spectr-data:/data
+    restart: unless-stopped
+
+volumes:
+  spectr-data: {}

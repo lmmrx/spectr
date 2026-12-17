@@ -1,0 +1,809 @@
+{
+    "name":  "home",
+    "description":  "Two-storey home: 5 rooms per floor, furniture, stairs and a tour path (all rooms assumed).",
+    "house":  {
+                  "width":  12,
+                  "depth":  9,
+                  "wall_height":  1.0,
+                  "wall_thickness":  0.12,
+                  "storey_height":  2.7
+              },
+    "floors":  [
+                   {
+                       "id":  0,
+                       "name":  "Ground floor"
+                   },
+                   {
+                       "id":  1,
+                       "name":  "Upper floor"
+                   }
+               ],
+    "rooms":  [
+                  {
+                      "id":  "living",
+                      "floor":  0,
+                      "name":  "Living room",
+                      "x":  0,
+                      "z":  0,
+                      "w":  6,
+                      "d":  5,
+                      "material":  "wood",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "kitchen",
+                      "floor":  0,
+                      "name":  "Kitchen",
+                      "x":  6,
+                      "z":  0,
+                      "w":  6,
+                      "d":  3.5,
+                      "material":  "tile",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "office",
+                      "floor":  0,
+                      "name":  "Office",
+                      "x":  0,
+                      "z":  5,
+                      "w":  6,
+                      "d":  4,
+                      "material":  "wood",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "hall",
+                      "floor":  0,
+                      "name":  "Hallway",
+                      "x":  6,
+                      "z":  3.5,
+                      "w":  3,
+                      "d":  5.5,
+                      "material":  "tile",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "utility",
+                      "floor":  0,
+                      "name":  "Utility / WC",
+                      "x":  9,
+                      "z":  3.5,
+                      "w":  3,
+                      "d":  5.5,
+                      "material":  "tile",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "bed1",
+                      "floor":  1,
+                      "name":  "Bedroom 1",
+                      "x":  0,
+                      "z":  0,
+                      "w":  6,
+                      "d":  5,
+                      "material":  "wood",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "bed2",
+                      "floor":  1,
+                      "name":  "Bedroom 2",
+                      "x":  6,
+                      "z":  0,
+                      "w":  6,
+                      "d":  3.5,
+                      "material":  "wood",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "study",
+                      "floor":  1,
+                      "name":  "Study",
+                      "x":  0,
+                      "z":  5,
+                      "w":  6,
+                      "d":  4,
+                      "material":  "wood",
+                      "assumed":  true
+                  },
+                  {
+                      "id":  "landing",
+                      "floor":  1,
+                      "name":  "Landing",
+                      "x":  6,
+                      "z":  3.5,
+                      "w":  3,
+                      "d":  5.5,
+                      "material":  "wood",
+                      "assumed":  true,
+                      "opening":  {
+                                      "x":  6.25,
+                                      "z":  5.0,
+                                      "w":  1.05,
+                                      "d":  3.0,
+                                      "note":  "stairwell"
+                                  }
+                  },
+                  {
+                      "id":  "bath",
+                      "floor":  1,
+                      "name":  "Bathroom",
+                      "x":  9,
+                      "z":  3.5,
+                      "w":  3,
+                      "d":  5.5,
+                      "material":  "tile",
+                      "assumed":  true
+                  }
+              ],
+    "doors":  [
+                  {
+                      "floor":  0,
+                      "x":  6,
+                      "z":  1.75,
+                      "width":  1.0,
+                      "note":  "living-kitchen"
+                  },
+                  {
+                      "floor":  0,
+                      "x":  6,
+                      "z":  4.25,
+                      "width":  1.0,
+                      "note":  "living-hall"
+                  },
+                  {
+                      "floor":  0,
+                      "x":  6,
+                      "z":  8.5,
+                      "width":  0.9,
+                      "note":  "office-hall (clear of the stairs)"
+                  },
+                  {
+                      "floor":  0,
+                      "x":  7.5,
+                      "z":  3.5,
+                      "width":  1.0,
+                      "note":  "kitchen-hall"
+                  },
+                  {
+                      "floor":  0,
+                      "x":  9,
+                      "z":  6.5,
+                      "width":  1.0,
+                      "note":  "hall-utility"
+                  },
+                  {
+                      "floor":  0,
+                      "x":  8.1,
+                      "z":  9,
+                      "width":  1.1,
+                      "note":  "front door"
+                  },
+                  {
+                      "floor":  1,
+                      "x":  6,
+                      "z":  4.25,
+                      "width":  1.0,
+                      "note":  "bed1-landing"
+                  },
+                  {
+                      "floor":  1,
+                      "x":  6,
+                      "z":  8.5,
+                      "width":  0.9,
+                      "note":  "study-landing (clear of the stairwell)"
+                  },
+                  {
+                      "floor":  1,
+                      "x":  7.5,
+                      "z":  3.5,
+                      "width":  1.0,
+                      "note":  "bed2-landing"
+                  },
+                  {
+                      "floor":  1,
+                      "x":  9,
+                      "z":  6.5,
+                      "width":  1.0,
+                      "note":  "bath-landing"
+                  }
+              ],
+    "furniture":  [
+                      {
+                          "room":  "living",
+                          "type":  "rug",
+                          "x":  2.4,
+                          "z":  2.9,
+                          "w":  2.8,
+                          "d":  1.9,
+                          "h":  0.02
+                      },
+                      {
+                          "room":  "living",
+                          "type":  "sofa",
+                          "x":  2.4,
+                          "z":  4.2,
+                          "w":  2.6,
+                          "d":  0.9,
+                          "h":  0.8
+                      },
+                      {
+                          "room":  "living",
+                          "type":  "coffee_table",
+                          "x":  2.4,
+                          "z":  2.9,
+                          "w":  1.2,
+                          "d":  0.6,
+                          "h":  0.4
+                      },
+                      {
+                          "room":  "living",
+                          "type":  "tv_stand",
+                          "x":  2.4,
+                          "z":  0.35,
+                          "w":  1.8,
+                          "d":  0.45,
+                          "h":  0.5
+                      },
+                      {
+                          "room":  "living",
+                          "type":  "armchair",
+                          "x":  4.9,
+                          "z":  2.3,
+                          "w":  0.9,
+                          "d":  0.9,
+                          "h":  0.8,
+                          "rot":  -90
+                      },
+                      {
+                          "room":  "living",
+                          "type":  "plant",
+                          "x":  0.45,
+                          "z":  4.5,
+                          "w":  0.5,
+                          "d":  0.5,
+                          "h":  1.0
+                      },
+                      {
+                          "room":  "kitchen",
+                          "type":  "counter",
+                          "x":  9.2,
+                          "z":  0.35,
+                          "w":  5.4,
+                          "d":  0.6,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "kitchen",
+                          "type":  "fridge",
+                          "x":  11.6,
+                          "z":  1.4,
+                          "w":  0.7,
+                          "d":  0.7,
+                          "h":  1.8,
+                          "rot":  -90
+                      },
+                      {
+                          "room":  "kitchen",
+                          "type":  "table",
+                          "x":  9.4,
+                          "z":  2.2,
+                          "w":  1.6,
+                          "d":  0.9,
+                          "h":  0.75
+                      },
+                      {
+                          "room":  "kitchen",
+                          "type":  "chair",
+                          "x":  9.0,
+                          "z":  2.95,
+                          "w":  0.45,
+                          "d":  0.45,
+                          "h":  0.9,
+                          "rot":  180
+                      },
+                      {
+                          "room":  "kitchen",
+                          "type":  "chair",
+                          "x":  9.8,
+                          "z":  2.95,
+                          "w":  0.45,
+                          "d":  0.45,
+                          "h":  0.9,
+                          "rot":  180
+                      },
+                      {
+                          "room":  "office",
+                          "type":  "desk",
+                          "x":  1.5,
+                          "z":  8.5,
+                          "w":  1.6,
+                          "d":  0.7,
+                          "h":  0.75
+                      },
+                      {
+                          "room":  "office",
+                          "type":  "chair",
+                          "x":  1.5,
+                          "z":  7.85,
+                          "w":  0.5,
+                          "d":  0.5,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "office",
+                          "type":  "bookshelf",
+                          "x":  5.65,
+                          "z":  6.4,
+                          "w":  1.6,
+                          "d":  0.4,
+                          "h":  1.8,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "office",
+                          "type":  "plant",
+                          "x":  0.45,
+                          "z":  5.5,
+                          "w":  0.5,
+                          "d":  0.5,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "hall",
+                          "type":  "stairs",
+                          "x":  6.75,
+                          "z":  6.5,
+                          "w":  1.0,
+                          "d":  3.0,
+                          "h":  1.35
+                      },
+                      {
+                          "room":  "hall",
+                          "type":  "shelf",
+                          "x":  8.75,
+                          "z":  8.0,
+                          "w":  0.35,
+                          "d":  1.0,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "utility",
+                          "type":  "washer",
+                          "x":  11.55,
+                          "z":  8.5,
+                          "w":  0.6,
+                          "d":  0.6,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "utility",
+                          "type":  "sink",
+                          "x":  10.6,
+                          "z":  8.6,
+                          "w":  0.6,
+                          "d":  0.45,
+                          "h":  0.85
+                      },
+                      {
+                          "room":  "utility",
+                          "type":  "toilet",
+                          "x":  11.55,
+                          "z":  4.2,
+                          "w":  0.45,
+                          "d":  0.65,
+                          "h":  0.75,
+                          "rot":  -90
+                      },
+                      {
+                          "room":  "bed1",
+                          "type":  "bed",
+                          "x":  2.5,
+                          "z":  2.2,
+                          "w":  1.6,
+                          "d":  2.1,
+                          "h":  0.55
+                      },
+                      {
+                          "room":  "bed1",
+                          "type":  "nightstand",
+                          "x":  3.65,
+                          "z":  1.4,
+                          "w":  0.45,
+                          "d":  0.4,
+                          "h":  0.5
+                      },
+                      {
+                          "room":  "bed1",
+                          "type":  "wardrobe",
+                          "x":  0.35,
+                          "z":  4.0,
+                          "w":  1.6,
+                          "d":  0.6,
+                          "h":  1.9,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "bed1",
+                          "type":  "rug",
+                          "x":  2.5,
+                          "z":  3.7,
+                          "w":  2.2,
+                          "d":  0.9,
+                          "h":  0.02
+                      },
+                      {
+                          "room":  "bed2",
+                          "type":  "bed",
+                          "x":  10.4,
+                          "z":  1.4,
+                          "w":  1.4,
+                          "d":  2.0,
+                          "h":  0.55,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "bed2",
+                          "type":  "desk",
+                          "x":  6.9,
+                          "z":  0.45,
+                          "w":  1.2,
+                          "d":  0.6,
+                          "h":  0.75
+                      },
+                      {
+                          "room":  "study",
+                          "type":  "desk",
+                          "x":  1.2,
+                          "z":  8.5,
+                          "w":  1.4,
+                          "d":  0.65,
+                          "h":  0.75
+                      },
+                      {
+                          "room":  "study",
+                          "type":  "chair",
+                          "x":  1.2,
+                          "z":  7.9,
+                          "w":  0.45,
+                          "d":  0.45,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "study",
+                          "type":  "bed",
+                          "x":  4.8,
+                          "z":  6.0,
+                          "w":  0.95,
+                          "d":  2.0,
+                          "h":  0.5,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "study",
+                          "type":  "bookshelf",
+                          "x":  0.3,
+                          "z":  6.0,
+                          "w":  1.4,
+                          "d":  0.4,
+                          "h":  1.6,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "landing",
+                          "type":  "railing",
+                          "x":  7.35,
+                          "z":  6.5,
+                          "w":  0.05,
+                          "d":  3.0,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "landing",
+                          "type":  "plant",
+                          "x":  8.6,
+                          "z":  8.6,
+                          "w":  0.45,
+                          "d":  0.45,
+                          "h":  0.9
+                      },
+                      {
+                          "room":  "bath",
+                          "type":  "bathtub",
+                          "x":  11.15,
+                          "z":  4.9,
+                          "w":  1.6,
+                          "d":  0.75,
+                          "h":  0.55,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "bath",
+                          "type":  "sink",
+                          "x":  9.45,
+                          "z":  8.4,
+                          "w":  0.6,
+                          "d":  0.45,
+                          "h":  0.85,
+                          "rot":  90
+                      },
+                      {
+                          "room":  "bath",
+                          "type":  "toilet",
+                          "x":  11.55,
+                          "z":  8.4,
+                          "w":  0.45,
+                          "d":  0.65,
+                          "h":  0.75,
+                          "rot":  -90
+                      }
+                  ],
+    "walk":  [
+                 {
+                     "floor":  0,
+                     "x":  8.1,
+                     "z":  7.6,
+                     "stop":  "hall",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.9,
+                     "z":  4.3
+                 },
+                 {
+                     "floor":  0,
+                     "x":  6.0,
+                     "z":  4.25
+                 },
+                 {
+                     "floor":  0,
+                     "x":  4.1,
+                     "z":  3.3,
+                     "stop":  "living",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  5.65,
+                     "z":  3.3
+                 },
+                 {
+                     "floor":  0,
+                     "x":  5.65,
+                     "z":  1.75
+                 },
+                 {
+                     "floor":  0,
+                     "x":  6.0,
+                     "z":  1.75
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.3,
+                     "z":  2.4,
+                     "stop":  "kitchen",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.5,
+                     "z":  3.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.9,
+                     "z":  4.3
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.9,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  6.0,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  3.3,
+                     "z":  6.6,
+                     "stop":  "office",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  6.0,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.9,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  8.2,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  9.0,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  10.3,
+                     "z":  6.4,
+                     "stop":  "utility",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  9.0,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  8.2,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  8.2,
+                     "z":  7.2
+                 },
+                 {
+                     "floor":  0,
+                     "x":  7.9,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  6.75,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  6.75,
+                     "z":  4.6
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.8,
+                     "z":  4.6
+                 },
+                 {
+                     "floor":  1,
+                     "x":  8.1,
+                     "z":  5.6,
+                     "stop":  "landing",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.9,
+                     "z":  4.25
+                 },
+                 {
+                     "floor":  1,
+                     "x":  6.0,
+                     "z":  4.25
+                 },
+                 {
+                     "floor":  1,
+                     "x":  4.3,
+                     "z":  3.6,
+                     "stop":  "bed1",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  6.0,
+                     "z":  4.25
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.6,
+                     "z":  4.1
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.5,
+                     "z":  3.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.9,
+                     "z":  2.1,
+                     "stop":  "bed2",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.5,
+                     "z":  3.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  8.1,
+                     "z":  4.6
+                 },
+                 {
+                     "floor":  1,
+                     "x":  8.1,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  9.0,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  10.2,
+                     "z":  7.0,
+                     "stop":  "bath",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  9.0,
+                     "z":  6.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  8.0,
+                     "z":  7.4
+                 },
+                 {
+                     "floor":  1,
+                     "x":  8.0,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  6.0,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  3.0,
+                     "z":  6.9,
+                     "stop":  "study",
+                     "dwell":  2.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  6.0,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.9,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  1,
+                     "x":  7.9,
+                     "z":  4.6
+                 },
+                 {
+                     "floor":  1,
+                     "x":  6.75,
+                     "z":  4.6
+                 },
+                 {
+                     "floor":  0,
+                     "x":  6.75,
+                     "z":  8.5
+                 },
+                 {
+                     "floor":  0,
+                     "x":  8.1,
+                     "z":  8.3
+                 }
+             ]
+}

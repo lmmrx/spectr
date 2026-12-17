@@ -1,0 +1,5 @@
+# Optional: only needed for the "SNMP LLDP/CDP neighbours" integration.
+#   pip install -r requirements-optional.txt
+# PySNMP (LeXtudio fork) is BSD-2-Clause; pyasn1 is BSD-2-Clause.
+pysnmp==7.1.30
+pyasn1==0.6.5

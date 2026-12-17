@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Node (Phase 2)
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local data — never commit inventory, logs or databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+data/
+logs/
+*.log
+
+# Secrets — never commit
+.env
+.env.*
+secrets/
+*.secret
+*.key
+*.pem
+*credentials*
+spectr-secrets.*

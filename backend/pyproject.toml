@@ -1,0 +1,21 @@
+[project]
+name = "spectr"
+version = "0.5.0"
+description = "Local-first, safety-first network discovery and inventory"
+requires-python = ">=3.12"
+# Project licence not chosen yet; add one before distributing.
+
+[tool.ruff]
+target-version = "py312"
+line-length = 140
+extend-exclude = ["spectr/migrations/versions"]
+
+[tool.ruff.lint]
+# Bugs and dead code: undefined/unused names, bugbear, stale noqa, unsafe patterns.
+select = ["F", "E9", "B", "UP", "SIM", "RUF100", "PLE", "PLW"]
+ignore = ["B008", "SIM108", "PLW0603", "PLW2901"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["error::DeprecationWarning:spectr.*"]

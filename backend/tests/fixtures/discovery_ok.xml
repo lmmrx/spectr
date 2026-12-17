@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Mock data for tests. Not from a real network. -->
+<nmaprun scanner="nmap" args="nmap -sn -oX - 192.168.10.0/24" start="1761645000" version="7.95" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.10.1" addrtype="ipv4"/>
+<address addr="00:1A:2B:3C:4D:5E" addrtype="mac" vendor="Cisco Systems"/>
+<hostnames><hostname name="core-sw1.hotel.local" type="PTR"/></hostnames>
+<times srtt="900" rttvar="5000" to="100000"/>
+</host>
+<host><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.10.21" addrtype="ipv4"/>
+<address addr="DA:A1:19:00:00:01" addrtype="mac"/>
+<hostnames></hostnames>
+</host>
+<host><status state="up" reason="syn-ack" reason_ttl="64"/>
+<address addr="192.168.10.40" addrtype="ipv4"/>
+<hostnames><hostname name="frontdesk-pc" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="echo-reply" reason_ttl="64"/>
+<address addr="192.168.10.77" addrtype="ipv4"/>
+</host>
+<runstats><finished time="1761645012" timestr="Tue Oct 28 10:10:12 2026" summary="Nmap done" elapsed="12.00" exit="success"/><hosts up="4" down="252" total="256"/>
+</runstats>
+</nmaprun>

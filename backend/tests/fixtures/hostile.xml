@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<!-- Mock hostile input: injected names, out-of-scope hosts, bad MACs and ports. -->
+<nmaprun scanner="nmap" version="7.95&#x200b;&#x202e;" xmloutputversion="1.05">
+<host><status state="up" reason="syn-ack"/>
+<address addr="192.168.10.5" addrtype="ipv4"/>
+<address addr="ZZ:ZZ:ZZ:ZZ:ZZ:ZZ" addrtype="mac" vendor="Evil"/>
+<hostnames><hostname name="&lt;script&gt;alert(1)&lt;/script&gt;" type="PTR"/></hostnames>
+</host>
+<host><status state="up" reason="syn-ack"/>
+<address addr="192.168.10.6" addrtype="ipv4"/>
+<address addr="01:00:5E:00:00:01" addrtype="mac" vendor="Multicast"/>
+<hostnames><hostname name="bad&#x0a;name; rm -rf /" type="PTR"/></hostnames>
+<ports>
+<port protocol="tcp" portid="99999"><state state="open"/></port>
+<port protocol="sctp" portid="80"><state state="open"/></port>
+<port protocol="tcp" portid="abc"><state state="open"/></port>
+<port protocol="tcp" portid="9100"><state state="open"/><service name="jetdirect&#x200b;"/></port>
+</ports>
+</host>
+<host><status state="up" reason="syn-ack"/>
+<address addr="8.8.8.8" addrtype="ipv4"/>
+</host>
+<host><status state="up" reason="syn-ack"/>
+<address addr="not-an-ip" addrtype="ipv4"/>
+</host>
+<host><status state="up" reason="syn-ack"/>
+<address addr="192.168.10.7" addrtype="ipv4"/>
+<address addr="00:11:22:33:44:66" addrtype="mac" vendor="Vendor&#x202e;gpj.exe   with     spaces"/>
+</host>
+<runstats><finished time="1761645012" exit="success"/></runstats>
+</nmaprun>
